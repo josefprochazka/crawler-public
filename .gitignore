@@ -1,0 +1,43 @@
+# Hesla a místní nastavení
+.env
+.env.*
+!.env.example
+*.local.json
+secrets.json
+appsettings.*.local.json
+.claude/settings.local.json
+
+# Osobní a stažená data
+CV*
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# IDE
+.vs/
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+*.user
+*.suo
+
+# Build a závislosti
+[Bb]in/
+[Oo]bj/
+dist/
+build/
+node_modules/
+vendor/
+TestResults/
+__pycache__/
+.venv/
+
+# Logy, dočasné a systémové soubory
+*.log
+tmp/
+Thumbs.db
+.DS_Store

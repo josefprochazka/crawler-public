@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="cs"><head><meta charset="utf-8"><title>Crawler</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<!--pwa--><meta name="theme-color" content="#87ceeb"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png"><!--/pwa-->
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:#87ceeb;color:#0b2a3a;font:18px/1.5 system-ui,sans-serif;padding:16px}
+form{background:#fff;border-radius:22px;padding:26px;width:min(100%,380px);display:grid;gap:14px}h1{margin:0;font-size:30px;line-height:1.1}
+input,button{font:inherit;min-height:50px;border-radius:14px;width:100%}input{border:2px solid #87ceeb;padding:0 14px;color:inherit;background:#fff}
+button{border:0;background:#a6f000;color:#142600;font-weight:700;cursor:pointer}button:disabled{opacity:.6}p{margin:0}#chyba{color:#a3003f;font-weight:700}
+:focus-visible{outline:3px solid #005f8c;outline-offset:2px}[hidden]{display:none}
+</style></head><body>
+<form id="f" hidden><h1>Crawler</h1><label for="h">Heslo</label><input id="h" type="password" autocomplete="current-password" required><button id="b">Otevřít</button><p id="chyba" role="alert"></p></form>
+<script src="app.js"></script></body></html>
