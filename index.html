@@ -8,6 +8,7 @@ form{background:#fff;border-radius:22px;padding:26px;width:min(100%,380px);displ
 input,button{font:inherit;min-height:50px;border-radius:14px;width:100%}input{border:2px solid #87ceeb;padding:0 14px;color:inherit;background:#fff}
 button{border:0;background:#a6f000;color:#142600;font-weight:700;cursor:pointer}button:disabled{opacity:.6}p{margin:0}#chyba{color:#a3003f;font-weight:700}
 :focus-visible{outline:3px solid #005f8c;outline-offset:2px}[hidden]{display:none}
+#pole{position:relative}#pole input{padding-right:58px}#oko{position:absolute;right:0;top:0;width:54px;height:100%;background:none;color:#0b2a3a;display:grid;place-items:center}#oko[aria-pressed=true] #skrt{display:none}
 </style></head><body>
-<form id="f" hidden><h1>Crawler</h1><label for="h">Heslo</label><input id="h" type="password" autocomplete="current-password" required><button id="b">Otevřít</button><p id="chyba" role="alert"></p></form>
-<script src="app.js"></script></body></html>
+<form id="f" hidden><h1>Crawler</h1><label for="h">Heslo</label><div id="pole"><input id="h" type="password" autocomplete="current-password" autocapitalize="none" autocorrect="off" spellcheck="false" required><button id="oko" type="button" aria-label="Zobrazit heslo" aria-pressed="false"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M2 12Q12-1 22 12Q12 25 2 12Z"/><circle cx="12" cy="12" r="3.2"/><path id="skrt" d="M4 21L20 3"/></svg></button></div><button id="b">Otevřít</button><p id="chyba" role="alert"></p></form>
+<script src="app.js?v=2"></script></body></html>

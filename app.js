@@ -20,6 +20,14 @@
   const decrypt = async (key, o) => new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: bytes(o.iv) }, key, bytes(o.data)));
   const show = html => { document.open(); document.write(html); document.close(); };
 
+  $('oko').addEventListener('click', () => {
+    const videt = $('h').type === 'password';
+    $('h').type = videt ? 'text' : 'password';
+    $('oko').setAttribute('aria-pressed', videt);
+    $('oko').setAttribute('aria-label', videt ? 'Skrýt heslo' : 'Zobrazit heslo');
+    $('h').focus();
+  });
+
   const start = async () => {
     if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
     const res = await fetch('obsah.json', { cache: 'no-cache' });

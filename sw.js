@@ -1,6 +1,6 @@
 // Nejdřív síť (čerstvá data), bez internetu poslední uložená verze. Ukládá se jen zašifrovaný obsah.
-const CACHE = 'crawler-public-v1';
-const FILES = ['./', './index.html', './app.js', './obsah.json', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
+const CACHE = 'crawler-public-v2';
+const FILES = ['./', './index.html', './app.js?v=2', './obsah.json', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 // Na stejné adrese běží i jiné appky, proto mazat jen vlastní staré mezipaměti.
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('crawler-public-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
